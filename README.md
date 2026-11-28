@@ -1,3 +1,5 @@
+[![Publish](https://github.com/cloud-fronts-group/cloud-ai/actions/workflows/publish.yml/badge.svg?event=deployment)](https://github.com/cloud-fronts-group/cloud-ai/actions/workflows/publish.yml)
+
 # Cloud AI — General Coding + Data + Data Science + AI Engineering
 
 A Vibe Coding assistant for VS Code that goes far beyond simple chat. **Cloud AI** turns your editor into a specialist across four full areas:
